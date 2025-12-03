@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PoC Fetch API (GET e POST) - Projeto JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fetch API: Consumindo a PokéAPI (Método GET)</h1>
+        <p>Demonstração de requisições assíncronas em JavaScript.</p>
+    </header>
+
+    <main>
+        <section id="get-section">
+            <h2>Busca de Pokémon (Método GET)</h2>
+            <div class="input-group">
+                <label for="pokemon-input">Nome ou ID do Pokémon:</label>
+                <input type="text" id="pokemon-input" value="pikachu" placeholder="Ex: Charizard ou 6">
+                <button id="search-button">Buscar Dados</button>
+            </div>
+            
+            <div id="pokemon-info" class="card">
+                <p>Use a barra acima para buscar um Pokémon e ver os dados da API.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="post-section">
+            <h2>Demonstração de Envio (Método POST)</h2>
+            <p>Este exemplo usa o "JSONPlaceholder" para simular a criação de um novo post em um servidor.</p>
+            <button id="post-button">Simular Envio (Método POST)</button>
+            <div id="post-status" class="card">
+                <p>Clique no botão para executar o POST e ver o resultado no console do navegador.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Colaborativo - JavaScript na Prática Avançada - Correa não me reprova </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
